@@ -1,6 +1,6 @@
 # GernStartup
 
-GernStartup é um software utilitário portátil desenvolvido pela **MProgram Corp.** com o intuito de analisar o desempenho de inicialização do Windows, identificar os programas, serviços e drivers que mais atrasam o boot e gerenciar inicializadores de forma segura e reversível.
+GernStartup é um software utilitário portátil desenvolvido pela **MProgram Corp.** com o intuito de analisar o desempenho de inicialização do Windows, visualizar a linha do tempo completa do boot, identificar os programas, serviços e drivers que mais causam atrasos e gerenciar inicializadores de forma segura e reversível.
 
 ---
 
@@ -15,11 +15,17 @@ O GernStartup é um aplicativo 100% portátil, pronto para uso direto, sem depen
 
 ## Funcionalidades
 
-### Painel de Performance & Histórico de Boot
+### Painel de Performance & Evolução (Antes / Depois)
 - **Tempo Total de Boot**: Exibe o tempo total da inicialização selecionada com comparação automática em relação ao boot anterior.
 - **Divisão do Boot**: Mostra visualmente quanto tempo foi gasto na inicialização principal do sistema e no carregamento pós-boot (área de trabalho e aplicativos).
 - **Pontuação de Eficiência**: Classifica o desempenho do boot (*Excelente*, *Bom*, *Moderado* ou *Crítico*) considerando o tempo total e o impacto causado por programas de terceiros.
-- **Histórico dos Últimos Boots**: Permite navegar pelas inicializações recentes do Windows para comparar resultados antes e depois das otimizações.
+- **Histórico Persistente dos Boots**: Mantém seu histórico de inicializações salvo para acompanhar a evolução real do computador mesmo ao longo do tempo.
+- **Comparação Antes vs. Agora**: Defina qualquer inicialização como referência (**Definir como Antes**) para medir facilmente o ganho ou perda em segundos e percentual após suas otimizações.
+
+### Timeline do Boot (Gantt)
+- **Linha do Tempo Visual**: Visualize em formato Gantt cada fase da inicialização e os itens que rodaram ao longo do boot, facilitando entender onde ocorreu cada atraso.
+- **Zoom Interativo**: Alterne rapidamente entre a visão ajustada (**Ajustar**) e ampliada (**2x**) para inspecionar trechos detalhados.
+- **Detalhes e Ação Rápida**: Passe o mouse ou clique sobre um bloco da linha do tempo para inspecionar informações e abrir diretamente a pasta do arquivo correspondente.
 
 ### Gargalos do Boot
 - **Detecção de Atrasos**: Lista os aplicativos, serviços e drivers que causaram lentidão na inicialização selecionada, classificados por nível de impacto (*Baixo*, *Moderado*, *Alto* e *Crítico*).
@@ -35,11 +41,12 @@ O GernStartup é um aplicativo 100% portátil, pronto para uso direto, sem depen
 
 ## Como usar
 
-1. Faça o download do [GernStartup v1.0.0](https://github.com/MProgramCorp/GernStartup/releases/tag/v1.0.0) (versão mais recente).
+1. Faça o download do [GernStartup v1.1.0](https://github.com/MProgramCorp/GernStartup/releases/tag/v1.1.0) (versão mais recente).
 2. Execute diretamente o arquivo `GernStartup.exe` — não requer instalação.
 3. Aguarde a leitura inicial do histórico de boot e dos inicializadores ativos (você pode clicar em **Atualizar** a qualquer momento).
-4. Use as abas **Gargalos do Boot** e **Inicializadores Ativos** para identificar o que está deixando o Windows mais lento, desativar itens desnecessários ou aplicar o **Atraso Inteligente**.
-5. Caso tente modificar um item global do sistema sem privilégios elevados, o aplicativo exibirá a opção **Reiniciar como Administrador** automaticamente.
+4. Use as abas **Timeline do Boot (Gantt)**, **Gargalos do Boot** e **Inicializadores Ativos** para visualizar as fases da inicialização, identificar o que está deixando o Windows mais lento, desativar itens desnecessários ou aplicar o **Atraso Inteligente**.
+5. Se quiser acompanhar o resultado das mudanças, selecione uma inicialização anterior e clique em **Definir como Antes**.
+6. Caso tente modificar um item global do sistema sem privilégios elevados, o aplicativo exibirá a opção **Reiniciar como Administrador** automaticamente.
 
 ---
 
